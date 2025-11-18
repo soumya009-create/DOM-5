@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPENSE TRACKER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="expense-track">
+            <section class="selection">
+                <input type="text" placeholder="expense name" class="expense-name">
+                <input type="text" placeholder="enter expense" class="expense">
+                <select id="expense-type">
+                    <option value="" selected disabled>Expense Type</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Food">Food</option>
+                    <option value="Saving">Saving</option>
+                    <option value="Loan">Loan</option>
+                </select>
+                <button class="add">Add Expense</button>
+            </section>
+             <ul>
+               
+                
+                <h1>Total: <span>00</span> Rupees</h1>
+             </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
